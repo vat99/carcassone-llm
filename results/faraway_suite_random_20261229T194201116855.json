@@ -1,0 +1,21 @@
+{
+ "prompt_version": "1",
+ "created": "20261229T194201116855",
+ "game": "faraway",
+ "kind": "suite",
+ "agent": "random",
+ "suite": {
+  "positions": 100,
+  "fame_lost_per_decision": 3.84,
+  "fame_lost_95": [
+   3.0,
+   4.77
+  ],
+  "best_move_rate": 0.35,
+  "by_phase": {
+   "pick": 3.66,
+   "play": 3.17,
+   "sanctuary": 6.3
+  }
+ }
+}

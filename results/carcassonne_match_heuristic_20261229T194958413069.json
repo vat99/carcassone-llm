@@ -1,0 +1,1639 @@
+{
+ "prompt_version": "1",
+ "created": "20261229T194958413069",
+ "game": "carcassonne",
+ "kind": "match",
+ "agent": "heuristic",
+ "summary": {
+  "random": {
+   "games": 100,
+   "win_rate": 0.83,
+   "win_rate_95": [
+    0.76,
+    0.895
+   ],
+   "margin": 10.98,
+   "margin_95": [
+    8.9,
+    13.05
+   ],
+   "mean_score": 30.3
+  },
+  "greedy": {
+   "games": 100,
+   "win_rate": 0.75,
+   "win_rate_95": [
+    0.67,
+    0.83
+   ],
+   "margin": 8.89,
+   "margin_95": [
+    6.74,
+    11.17
+   ],
+   "mean_score": 30.5
+  }
+ },
+ "rows": [
+  {
+   "opponent": "random",
+   "seed": 0,
+   "seat": 0,
+   "result": 1.0,
+   "score": 23,
+   "opponent_score": 18
+  },
+  {
+   "opponent": "random",
+   "seed": 0,
+   "seat": 1,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 17
+  },
+  {
+   "opponent": "random",
+   "seed": 1,
+   "seat": 0,
+   "result": 1.0,
+   "score": 42,
+   "opponent_score": 14
+  },
+  {
+   "opponent": "random",
+   "seed": 1,
+   "seat": 1,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 5
+  },
+  {
+   "opponent": "random",
+   "seed": 2,
+   "seat": 0,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 17
+  },
+  {
+   "opponent": "random",
+   "seed": 2,
+   "seat": 1,
+   "result": 0.0,
+   "score": 25,
+   "opponent_score": 27
+  },
+  {
+   "opponent": "random",
+   "seed": 3,
+   "seat": 0,
+   "result": 1.0,
+   "score": 34,
+   "opponent_score": 13
+  },
+  {
+   "opponent": "random",
+   "seed": 3,
+   "seat": 1,
+   "result": 1.0,
+   "score": 37,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "random",
+   "seed": 4,
+   "seat": 0,
+   "result": 1.0,
+   "score": 22,
+   "opponent_score": 17
+  },
+  {
+   "opponent": "random",
+   "seed": 4,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 14
+  },
+  {
+   "opponent": "random",
+   "seed": 5,
+   "seat": 0,
+   "result": 1.0,
+   "score": 39,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "random",
+   "seed": 5,
+   "seat": 1,
+   "result": 1.0,
+   "score": 26,
+   "opponent_score": 18
+  },
+  {
+   "opponent": "random",
+   "seed": 6,
+   "seat": 0,
+   "result": 1.0,
+   "score": 49,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "random",
+   "seed": 6,
+   "seat": 1,
+   "result": 1.0,
+   "score": 22,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "random",
+   "seed": 7,
+   "seat": 0,
+   "result": 1.0,
+   "score": 32,
+   "opponent_score": 29
+  },
+  {
+   "opponent": "random",
+   "seed": 7,
+   "seat": 1,
+   "result": 1.0,
+   "score": 28,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "random",
+   "seed": 8,
+   "seat": 0,
+   "result": 1.0,
+   "score": 39,
+   "opponent_score": 21
+  },
+  {
+   "opponent": "random",
+   "seed": 8,
+   "seat": 1,
+   "result": 1.0,
+   "score": 22,
+   "opponent_score": 18
+  },
+  {
+   "opponent": "random",
+   "seed": 9,
+   "seat": 0,
+   "result": 1.0,
+   "score": 28,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "random",
+   "seed": 9,
+   "seat": 1,
+   "result": 0.0,
+   "score": 29,
+   "opponent_score": 33
+  },
+  {
+   "opponent": "random",
+   "seed": 10,
+   "seat": 0,
+   "result": 1.0,
+   "score": 53,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "random",
+   "seed": 10,
+   "seat": 1,
+   "result": 1.0,
+   "score": 29,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "random",
+   "seed": 11,
+   "seat": 0,
+   "result": 0.0,
+   "score": 17,
+   "opponent_score": 31
+  },
+  {
+   "opponent": "random",
+   "seed": 11,
+   "seat": 1,
+   "result": 1.0,
+   "score": 19,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "random",
+   "seed": 12,
+   "seat": 0,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 11
+  },
+  {
+   "opponent": "random",
+   "seed": 12,
+   "seat": 1,
+   "result": 1.0,
+   "score": 28,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "random",
+   "seed": 13,
+   "seat": 0,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "random",
+   "seed": 13,
+   "seat": 1,
+   "result": 1.0,
+   "score": 47,
+   "opponent_score": 30
+  },
+  {
+   "opponent": "random",
+   "seed": 14,
+   "seat": 0,
+   "result": 0.0,
+   "score": 23,
+   "opponent_score": 26
+  },
+  {
+   "opponent": "random",
+   "seed": 14,
+   "seat": 1,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "random",
+   "seed": 15,
+   "seat": 0,
+   "result": 1.0,
+   "score": 28,
+   "opponent_score": 21
+  },
+  {
+   "opponent": "random",
+   "seed": 15,
+   "seat": 1,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 8
+  },
+  {
+   "opponent": "random",
+   "seed": 16,
+   "seat": 0,
+   "result": 1.0,
+   "score": 67,
+   "opponent_score": 28
+  },
+  {
+   "opponent": "random",
+   "seed": 16,
+   "seat": 1,
+   "result": 0.0,
+   "score": 37,
+   "opponent_score": 43
+  },
+  {
+   "opponent": "random",
+   "seed": 17,
+   "seat": 0,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 7
+  },
+  {
+   "opponent": "random",
+   "seed": 17,
+   "seat": 1,
+   "result": 0.0,
+   "score": 15,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "random",
+   "seed": 18,
+   "seat": 0,
+   "result": 1.0,
+   "score": 40,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "random",
+   "seed": 18,
+   "seat": 1,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 25
+  },
+  {
+   "opponent": "random",
+   "seed": 19,
+   "seat": 0,
+   "result": 1.0,
+   "score": 24,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "random",
+   "seed": 19,
+   "seat": 1,
+   "result": 1.0,
+   "score": 45,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "random",
+   "seed": 20,
+   "seat": 0,
+   "result": 1.0,
+   "score": 31,
+   "opponent_score": 3
+  },
+  {
+   "opponent": "random",
+   "seed": 20,
+   "seat": 1,
+   "result": 0.5,
+   "score": 19,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "random",
+   "seed": 21,
+   "seat": 0,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "random",
+   "seed": 21,
+   "seat": 1,
+   "result": 1.0,
+   "score": 32,
+   "opponent_score": 26
+  },
+  {
+   "opponent": "random",
+   "seed": 22,
+   "seat": 0,
+   "result": 1.0,
+   "score": 36,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "random",
+   "seed": 22,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 14
+  },
+  {
+   "opponent": "random",
+   "seed": 23,
+   "seat": 0,
+   "result": 1.0,
+   "score": 46,
+   "opponent_score": 13
+  },
+  {
+   "opponent": "random",
+   "seed": 23,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 4
+  },
+  {
+   "opponent": "random",
+   "seed": 24,
+   "seat": 0,
+   "result": 1.0,
+   "score": 18,
+   "opponent_score": 17
+  },
+  {
+   "opponent": "random",
+   "seed": 24,
+   "seat": 1,
+   "result": 0.0,
+   "score": 29,
+   "opponent_score": 39
+  },
+  {
+   "opponent": "random",
+   "seed": 25,
+   "seat": 0,
+   "result": 1.0,
+   "score": 32,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "random",
+   "seed": 25,
+   "seat": 1,
+   "result": 1.0,
+   "score": 38,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "random",
+   "seed": 26,
+   "seat": 0,
+   "result": 1.0,
+   "score": 41,
+   "opponent_score": 9
+  },
+  {
+   "opponent": "random",
+   "seed": 26,
+   "seat": 1,
+   "result": 1.0,
+   "score": 40,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "random",
+   "seed": 27,
+   "seat": 0,
+   "result": 1.0,
+   "score": 38,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "random",
+   "seed": 27,
+   "seat": 1,
+   "result": 1.0,
+   "score": 24,
+   "opponent_score": 12
+  },
+  {
+   "opponent": "random",
+   "seed": 28,
+   "seat": 0,
+   "result": 1.0,
+   "score": 24,
+   "opponent_score": 13
+  },
+  {
+   "opponent": "random",
+   "seed": 28,
+   "seat": 1,
+   "result": 1.0,
+   "score": 20,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "random",
+   "seed": 29,
+   "seat": 0,
+   "result": 0.0,
+   "score": 15,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "random",
+   "seed": 29,
+   "seat": 1,
+   "result": 1.0,
+   "score": 33,
+   "opponent_score": 9
+  },
+  {
+   "opponent": "random",
+   "seed": 30,
+   "seat": 0,
+   "result": 1.0,
+   "score": 38,
+   "opponent_score": 14
+  },
+  {
+   "opponent": "random",
+   "seed": 30,
+   "seat": 1,
+   "result": 1.0,
+   "score": 24,
+   "opponent_score": 17
+  },
+  {
+   "opponent": "random",
+   "seed": 31,
+   "seat": 0,
+   "result": 0.0,
+   "score": 16,
+   "opponent_score": 22
+  },
+  {
+   "opponent": "random",
+   "seed": 31,
+   "seat": 1,
+   "result": 1.0,
+   "score": 28,
+   "opponent_score": 14
+  },
+  {
+   "opponent": "random",
+   "seed": 32,
+   "seat": 0,
+   "result": 1.0,
+   "score": 28,
+   "opponent_score": 11
+  },
+  {
+   "opponent": "random",
+   "seed": 32,
+   "seat": 1,
+   "result": 1.0,
+   "score": 29,
+   "opponent_score": 21
+  },
+  {
+   "opponent": "random",
+   "seed": 33,
+   "seat": 0,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "random",
+   "seed": 33,
+   "seat": 1,
+   "result": 0.5,
+   "score": 23,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "random",
+   "seed": 34,
+   "seat": 0,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "random",
+   "seed": 34,
+   "seat": 1,
+   "result": 1.0,
+   "score": 34,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "random",
+   "seed": 35,
+   "seat": 0,
+   "result": 1.0,
+   "score": 20,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "random",
+   "seed": 35,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 6
+  },
+  {
+   "opponent": "random",
+   "seed": 36,
+   "seat": 0,
+   "result": 0.0,
+   "score": 27,
+   "opponent_score": 34
+  },
+  {
+   "opponent": "random",
+   "seed": 36,
+   "seat": 1,
+   "result": 1.0,
+   "score": 45,
+   "opponent_score": 31
+  },
+  {
+   "opponent": "random",
+   "seed": 37,
+   "seat": 0,
+   "result": 1.0,
+   "score": 46,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "random",
+   "seed": 37,
+   "seat": 1,
+   "result": 0.0,
+   "score": 29,
+   "opponent_score": 42
+  },
+  {
+   "opponent": "random",
+   "seed": 38,
+   "seat": 0,
+   "result": 1.0,
+   "score": 34,
+   "opponent_score": 7
+  },
+  {
+   "opponent": "random",
+   "seed": 38,
+   "seat": 1,
+   "result": 1.0,
+   "score": 16,
+   "opponent_score": 4
+  },
+  {
+   "opponent": "random",
+   "seed": 39,
+   "seat": 0,
+   "result": 0.0,
+   "score": 26,
+   "opponent_score": 27
+  },
+  {
+   "opponent": "random",
+   "seed": 39,
+   "seat": 1,
+   "result": 0.0,
+   "score": 12,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "random",
+   "seed": 40,
+   "seat": 0,
+   "result": 1.0,
+   "score": 31,
+   "opponent_score": 21
+  },
+  {
+   "opponent": "random",
+   "seed": 40,
+   "seat": 1,
+   "result": 1.0,
+   "score": 33,
+   "opponent_score": 12
+  },
+  {
+   "opponent": "random",
+   "seed": 41,
+   "seat": 0,
+   "result": 1.0,
+   "score": 31,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "random",
+   "seed": 41,
+   "seat": 1,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "random",
+   "seed": 42,
+   "seat": 0,
+   "result": 1.0,
+   "score": 34,
+   "opponent_score": 27
+  },
+  {
+   "opponent": "random",
+   "seed": 42,
+   "seat": 1,
+   "result": 1.0,
+   "score": 19,
+   "opponent_score": 11
+  },
+  {
+   "opponent": "random",
+   "seed": 43,
+   "seat": 0,
+   "result": 1.0,
+   "score": 42,
+   "opponent_score": 11
+  },
+  {
+   "opponent": "random",
+   "seed": 43,
+   "seat": 1,
+   "result": 1.0,
+   "score": 33,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "random",
+   "seed": 44,
+   "seat": 0,
+   "result": 0.0,
+   "score": 24,
+   "opponent_score": 30
+  },
+  {
+   "opponent": "random",
+   "seed": 44,
+   "seat": 1,
+   "result": 1.0,
+   "score": 38,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "random",
+   "seed": 45,
+   "seat": 0,
+   "result": 1.0,
+   "score": 29,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "random",
+   "seed": 45,
+   "seat": 1,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 30
+  },
+  {
+   "opponent": "random",
+   "seed": 46,
+   "seat": 0,
+   "result": 0.0,
+   "score": 21,
+   "opponent_score": 30
+  },
+  {
+   "opponent": "random",
+   "seed": 46,
+   "seat": 1,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 10
+  },
+  {
+   "opponent": "random",
+   "seed": 47,
+   "seat": 0,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 22
+  },
+  {
+   "opponent": "random",
+   "seed": 47,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "random",
+   "seed": 48,
+   "seat": 0,
+   "result": 1.0,
+   "score": 36,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "random",
+   "seed": 48,
+   "seat": 1,
+   "result": 0.0,
+   "score": 35,
+   "opponent_score": 36
+  },
+  {
+   "opponent": "random",
+   "seed": 49,
+   "seat": 0,
+   "result": 1.0,
+   "score": 33,
+   "opponent_score": 12
+  },
+  {
+   "opponent": "random",
+   "seed": 49,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 18
+  },
+  {
+   "opponent": "greedy",
+   "seed": 0,
+   "seat": 0,
+   "result": 1.0,
+   "score": 23,
+   "opponent_score": 22
+  },
+  {
+   "opponent": "greedy",
+   "seed": 0,
+   "seat": 1,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 17
+  },
+  {
+   "opponent": "greedy",
+   "seed": 1,
+   "seat": 0,
+   "result": 1.0,
+   "score": 38,
+   "opponent_score": 28
+  },
+  {
+   "opponent": "greedy",
+   "seed": 1,
+   "seat": 1,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 9
+  },
+  {
+   "opponent": "greedy",
+   "seed": 2,
+   "seat": 0,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 17
+  },
+  {
+   "opponent": "greedy",
+   "seed": 2,
+   "seat": 1,
+   "result": 0.0,
+   "score": 22,
+   "opponent_score": 29
+  },
+  {
+   "opponent": "greedy",
+   "seed": 3,
+   "seat": 0,
+   "result": 1.0,
+   "score": 34,
+   "opponent_score": 13
+  },
+  {
+   "opponent": "greedy",
+   "seed": 3,
+   "seat": 1,
+   "result": 1.0,
+   "score": 37,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "greedy",
+   "seed": 4,
+   "seat": 0,
+   "result": 1.0,
+   "score": 22,
+   "opponent_score": 17
+  },
+  {
+   "opponent": "greedy",
+   "seed": 4,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 14
+  },
+  {
+   "opponent": "greedy",
+   "seed": 5,
+   "seat": 0,
+   "result": 1.0,
+   "score": 33,
+   "opponent_score": 10
+  },
+  {
+   "opponent": "greedy",
+   "seed": 5,
+   "seat": 1,
+   "result": 1.0,
+   "score": 26,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "greedy",
+   "seed": 6,
+   "seat": 0,
+   "result": 1.0,
+   "score": 49,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "greedy",
+   "seed": 6,
+   "seat": 1,
+   "result": 1.0,
+   "score": 24,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "greedy",
+   "seed": 7,
+   "seat": 0,
+   "result": 1.0,
+   "score": 57,
+   "opponent_score": 26
+  },
+  {
+   "opponent": "greedy",
+   "seed": 7,
+   "seat": 1,
+   "result": 0.0,
+   "score": 29,
+   "opponent_score": 32
+  },
+  {
+   "opponent": "greedy",
+   "seed": 8,
+   "seat": 0,
+   "result": 1.0,
+   "score": 39,
+   "opponent_score": 21
+  },
+  {
+   "opponent": "greedy",
+   "seed": 8,
+   "seat": 1,
+   "result": 1.0,
+   "score": 22,
+   "opponent_score": 18
+  },
+  {
+   "opponent": "greedy",
+   "seed": 9,
+   "seat": 0,
+   "result": 1.0,
+   "score": 32,
+   "opponent_score": 22
+  },
+  {
+   "opponent": "greedy",
+   "seed": 9,
+   "seat": 1,
+   "result": 0.0,
+   "score": 29,
+   "opponent_score": 39
+  },
+  {
+   "opponent": "greedy",
+   "seed": 10,
+   "seat": 0,
+   "result": 1.0,
+   "score": 53,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "greedy",
+   "seed": 10,
+   "seat": 1,
+   "result": 1.0,
+   "score": 29,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "greedy",
+   "seed": 11,
+   "seat": 0,
+   "result": 0.0,
+   "score": 17,
+   "opponent_score": 31
+  },
+  {
+   "opponent": "greedy",
+   "seed": 11,
+   "seat": 1,
+   "result": 1.0,
+   "score": 19,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "greedy",
+   "seed": 12,
+   "seat": 0,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 11
+  },
+  {
+   "opponent": "greedy",
+   "seed": 12,
+   "seat": 1,
+   "result": 0.0,
+   "score": 23,
+   "opponent_score": 32
+  },
+  {
+   "opponent": "greedy",
+   "seed": 13,
+   "seat": 0,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "greedy",
+   "seed": 13,
+   "seat": 1,
+   "result": 1.0,
+   "score": 47,
+   "opponent_score": 29
+  },
+  {
+   "opponent": "greedy",
+   "seed": 14,
+   "seat": 0,
+   "result": 0.0,
+   "score": 23,
+   "opponent_score": 29
+  },
+  {
+   "opponent": "greedy",
+   "seed": 14,
+   "seat": 1,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "greedy",
+   "seed": 15,
+   "seat": 0,
+   "result": 1.0,
+   "score": 28,
+   "opponent_score": 21
+  },
+  {
+   "opponent": "greedy",
+   "seed": 15,
+   "seat": 1,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 8
+  },
+  {
+   "opponent": "greedy",
+   "seed": 16,
+   "seat": 0,
+   "result": 1.0,
+   "score": 67,
+   "opponent_score": 31
+  },
+  {
+   "opponent": "greedy",
+   "seed": 16,
+   "seat": 1,
+   "result": 0.0,
+   "score": 37,
+   "opponent_score": 43
+  },
+  {
+   "opponent": "greedy",
+   "seed": 17,
+   "seat": 0,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 7
+  },
+  {
+   "opponent": "greedy",
+   "seed": 17,
+   "seat": 1,
+   "result": 0.0,
+   "score": 15,
+   "opponent_score": 23
+  },
+  {
+   "opponent": "greedy",
+   "seed": 18,
+   "seat": 0,
+   "result": 1.0,
+   "score": 40,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "greedy",
+   "seed": 18,
+   "seat": 1,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 25
+  },
+  {
+   "opponent": "greedy",
+   "seed": 19,
+   "seat": 0,
+   "result": 0.0,
+   "score": 19,
+   "opponent_score": 35
+  },
+  {
+   "opponent": "greedy",
+   "seed": 19,
+   "seat": 1,
+   "result": 1.0,
+   "score": 45,
+   "opponent_score": 27
+  },
+  {
+   "opponent": "greedy",
+   "seed": 20,
+   "seat": 0,
+   "result": 1.0,
+   "score": 31,
+   "opponent_score": 3
+  },
+  {
+   "opponent": "greedy",
+   "seed": 20,
+   "seat": 1,
+   "result": 0.5,
+   "score": 19,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "greedy",
+   "seed": 21,
+   "seat": 0,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "greedy",
+   "seed": 21,
+   "seat": 1,
+   "result": 1.0,
+   "score": 32,
+   "opponent_score": 30
+  },
+  {
+   "opponent": "greedy",
+   "seed": 22,
+   "seat": 0,
+   "result": 1.0,
+   "score": 36,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "greedy",
+   "seed": 22,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 14
+  },
+  {
+   "opponent": "greedy",
+   "seed": 23,
+   "seat": 0,
+   "result": 1.0,
+   "score": 46,
+   "opponent_score": 13
+  },
+  {
+   "opponent": "greedy",
+   "seed": 23,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 4
+  },
+  {
+   "opponent": "greedy",
+   "seed": 24,
+   "seat": 0,
+   "result": 0.0,
+   "score": 18,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "greedy",
+   "seed": 24,
+   "seat": 1,
+   "result": 0.0,
+   "score": 29,
+   "opponent_score": 39
+  },
+  {
+   "opponent": "greedy",
+   "seed": 25,
+   "seat": 0,
+   "result": 1.0,
+   "score": 32,
+   "opponent_score": 15
+  },
+  {
+   "opponent": "greedy",
+   "seed": 25,
+   "seat": 1,
+   "result": 1.0,
+   "score": 38,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "greedy",
+   "seed": 26,
+   "seat": 0,
+   "result": 1.0,
+   "score": 41,
+   "opponent_score": 14
+  },
+  {
+   "opponent": "greedy",
+   "seed": 26,
+   "seat": 1,
+   "result": 1.0,
+   "score": 40,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "greedy",
+   "seed": 27,
+   "seat": 0,
+   "result": 1.0,
+   "score": 33,
+   "opponent_score": 21
+  },
+  {
+   "opponent": "greedy",
+   "seed": 27,
+   "seat": 1,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "greedy",
+   "seed": 28,
+   "seat": 0,
+   "result": 1.0,
+   "score": 24,
+   "opponent_score": 13
+  },
+  {
+   "opponent": "greedy",
+   "seed": 28,
+   "seat": 1,
+   "result": 0.0,
+   "score": 30,
+   "opponent_score": 34
+  },
+  {
+   "opponent": "greedy",
+   "seed": 29,
+   "seat": 0,
+   "result": 0.0,
+   "score": 15,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "greedy",
+   "seed": 29,
+   "seat": 1,
+   "result": 1.0,
+   "score": 33,
+   "opponent_score": 9
+  },
+  {
+   "opponent": "greedy",
+   "seed": 30,
+   "seat": 0,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 18
+  },
+  {
+   "opponent": "greedy",
+   "seed": 30,
+   "seat": 1,
+   "result": 0.5,
+   "score": 24,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "greedy",
+   "seed": 31,
+   "seat": 0,
+   "result": 0.0,
+   "score": 16,
+   "opponent_score": 22
+  },
+  {
+   "opponent": "greedy",
+   "seed": 31,
+   "seat": 1,
+   "result": 1.0,
+   "score": 28,
+   "opponent_score": 14
+  },
+  {
+   "opponent": "greedy",
+   "seed": 32,
+   "seat": 0,
+   "result": 1.0,
+   "score": 28,
+   "opponent_score": 11
+  },
+  {
+   "opponent": "greedy",
+   "seed": 32,
+   "seat": 1,
+   "result": 1.0,
+   "score": 29,
+   "opponent_score": 21
+  },
+  {
+   "opponent": "greedy",
+   "seed": 33,
+   "seat": 0,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 16
+  },
+  {
+   "opponent": "greedy",
+   "seed": 33,
+   "seat": 1,
+   "result": 0.0,
+   "score": 23,
+   "opponent_score": 28
+  },
+  {
+   "opponent": "greedy",
+   "seed": 34,
+   "seat": 0,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 25
+  },
+  {
+   "opponent": "greedy",
+   "seed": 34,
+   "seat": 1,
+   "result": 1.0,
+   "score": 34,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "greedy",
+   "seed": 35,
+   "seat": 0,
+   "result": 0.0,
+   "score": 24,
+   "opponent_score": 38
+  },
+  {
+   "opponent": "greedy",
+   "seed": 35,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 6
+  },
+  {
+   "opponent": "greedy",
+   "seed": 36,
+   "seat": 0,
+   "result": 0.0,
+   "score": 27,
+   "opponent_score": 34
+  },
+  {
+   "opponent": "greedy",
+   "seed": 36,
+   "seat": 1,
+   "result": 1.0,
+   "score": 45,
+   "opponent_score": 31
+  },
+  {
+   "opponent": "greedy",
+   "seed": 37,
+   "seat": 0,
+   "result": 1.0,
+   "score": 36,
+   "opponent_score": 21
+  },
+  {
+   "opponent": "greedy",
+   "seed": 37,
+   "seat": 1,
+   "result": 0.0,
+   "score": 29,
+   "opponent_score": 42
+  },
+  {
+   "opponent": "greedy",
+   "seed": 38,
+   "seat": 0,
+   "result": 1.0,
+   "score": 34,
+   "opponent_score": 7
+  },
+  {
+   "opponent": "greedy",
+   "seed": 38,
+   "seat": 1,
+   "result": 1.0,
+   "score": 24,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "greedy",
+   "seed": 39,
+   "seat": 0,
+   "result": 0.0,
+   "score": 26,
+   "opponent_score": 29
+  },
+  {
+   "opponent": "greedy",
+   "seed": 39,
+   "seat": 1,
+   "result": 0.0,
+   "score": 12,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "greedy",
+   "seed": 40,
+   "seat": 0,
+   "result": 1.0,
+   "score": 31,
+   "opponent_score": 25
+  },
+  {
+   "opponent": "greedy",
+   "seed": 40,
+   "seat": 1,
+   "result": 1.0,
+   "score": 33,
+   "opponent_score": 12
+  },
+  {
+   "opponent": "greedy",
+   "seed": 41,
+   "seat": 0,
+   "result": 1.0,
+   "score": 31,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "greedy",
+   "seed": 41,
+   "seat": 1,
+   "result": 1.0,
+   "score": 35,
+   "opponent_score": 26
+  },
+  {
+   "opponent": "greedy",
+   "seed": 42,
+   "seat": 0,
+   "result": 1.0,
+   "score": 34,
+   "opponent_score": 27
+  },
+  {
+   "opponent": "greedy",
+   "seed": 42,
+   "seat": 1,
+   "result": 1.0,
+   "score": 38,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "greedy",
+   "seed": 43,
+   "seat": 0,
+   "result": 1.0,
+   "score": 42,
+   "opponent_score": 11
+  },
+  {
+   "opponent": "greedy",
+   "seed": 43,
+   "seat": 1,
+   "result": 1.0,
+   "score": 33,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "greedy",
+   "seed": 44,
+   "seat": 0,
+   "result": 0.0,
+   "score": 17,
+   "opponent_score": 33
+  },
+  {
+   "opponent": "greedy",
+   "seed": 44,
+   "seat": 1,
+   "result": 1.0,
+   "score": 38,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "greedy",
+   "seed": 45,
+   "seat": 0,
+   "result": 1.0,
+   "score": 29,
+   "opponent_score": 24
+  },
+  {
+   "opponent": "greedy",
+   "seed": 45,
+   "seat": 1,
+   "result": 0.0,
+   "score": 22,
+   "opponent_score": 28
+  },
+  {
+   "opponent": "greedy",
+   "seed": 46,
+   "seat": 0,
+   "result": 0.0,
+   "score": 21,
+   "opponent_score": 30
+  },
+  {
+   "opponent": "greedy",
+   "seed": 46,
+   "seat": 1,
+   "result": 1.0,
+   "score": 27,
+   "opponent_score": 25
+  },
+  {
+   "opponent": "greedy",
+   "seed": 47,
+   "seat": 0,
+   "result": 1.0,
+   "score": 30,
+   "opponent_score": 22
+  },
+  {
+   "opponent": "greedy",
+   "seed": 47,
+   "seat": 1,
+   "result": 1.0,
+   "score": 25,
+   "opponent_score": 19
+  },
+  {
+   "opponent": "greedy",
+   "seed": 48,
+   "seat": 0,
+   "result": 1.0,
+   "score": 36,
+   "opponent_score": 29
+  },
+  {
+   "opponent": "greedy",
+   "seed": 48,
+   "seat": 1,
+   "result": 0.0,
+   "score": 35,
+   "opponent_score": 36
+  },
+  {
+   "opponent": "greedy",
+   "seed": 49,
+   "seat": 0,
+   "result": 1.0,
+   "score": 26,
+   "opponent_score": 20
+  },
+  {
+   "opponent": "greedy",
+   "seed": 49,
+   "seat": 1,
+   "result": 1.0,
+   "score": 26,
+   "opponent_score": 21
+  }
+ ]
+}

@@ -1,0 +1,665 @@
+{
+ "prompt_version": "1",
+ "created": "20261229T194333801512",
+ "game": "faraway",
+ "kind": "match",
+ "agent": "mc200",
+ "summary": {
+  "mc50": {
+   "games": 80,
+   "win_rate": 0.55,
+   "win_rate_95": [
+    0.45,
+    0.65
+   ],
+   "margin": 2.67,
+   "margin_95": [
+    -0.5,
+    6.15
+   ],
+   "mean_score": 69.2
+  }
+ },
+ "rows": [
+  {
+   "opponent": "mc50",
+   "seed": 0,
+   "seat": 0,
+   "result": 1.0,
+   "score": 95,
+   "opponent_score": 78
+  },
+  {
+   "opponent": "mc50",
+   "seed": 0,
+   "seat": 1,
+   "result": 1.0,
+   "score": 95,
+   "opponent_score": 43
+  },
+  {
+   "opponent": "mc50",
+   "seed": 1,
+   "seat": 0,
+   "result": 0.0,
+   "score": 58,
+   "opponent_score": 79
+  },
+  {
+   "opponent": "mc50",
+   "seed": 1,
+   "seat": 1,
+   "result": 1.0,
+   "score": 80,
+   "opponent_score": 62
+  },
+  {
+   "opponent": "mc50",
+   "seed": 2,
+   "seat": 0,
+   "result": 0.0,
+   "score": 64,
+   "opponent_score": 90
+  },
+  {
+   "opponent": "mc50",
+   "seed": 2,
+   "seat": 1,
+   "result": 0.0,
+   "score": 60,
+   "opponent_score": 76
+  },
+  {
+   "opponent": "mc50",
+   "seed": 3,
+   "seat": 0,
+   "result": 1.0,
+   "score": 60,
+   "opponent_score": 57
+  },
+  {
+   "opponent": "mc50",
+   "seed": 3,
+   "seat": 1,
+   "result": 0.0,
+   "score": 50,
+   "opponent_score": 66
+  },
+  {
+   "opponent": "mc50",
+   "seed": 4,
+   "seat": 0,
+   "result": 0.0,
+   "score": 44,
+   "opponent_score": 58
+  },
+  {
+   "opponent": "mc50",
+   "seed": 4,
+   "seat": 1,
+   "result": 1.0,
+   "score": 72,
+   "opponent_score": 58
+  },
+  {
+   "opponent": "mc50",
+   "seed": 5,
+   "seat": 0,
+   "result": 0.0,
+   "score": 57,
+   "opponent_score": 69
+  },
+  {
+   "opponent": "mc50",
+   "seed": 5,
+   "seat": 1,
+   "result": 1.0,
+   "score": 80,
+   "opponent_score": 57
+  },
+  {
+   "opponent": "mc50",
+   "seed": 6,
+   "seat": 0,
+   "result": 0.0,
+   "score": 69,
+   "opponent_score": 69
+  },
+  {
+   "opponent": "mc50",
+   "seed": 6,
+   "seat": 1,
+   "result": 1.0,
+   "score": 72,
+   "opponent_score": 63
+  },
+  {
+   "opponent": "mc50",
+   "seed": 7,
+   "seat": 0,
+   "result": 1.0,
+   "score": 72,
+   "opponent_score": 69
+  },
+  {
+   "opponent": "mc50",
+   "seed": 7,
+   "seat": 1,
+   "result": 1.0,
+   "score": 69,
+   "opponent_score": 66
+  },
+  {
+   "opponent": "mc50",
+   "seed": 8,
+   "seat": 0,
+   "result": 1.0,
+   "score": 101,
+   "opponent_score": 48
+  },
+  {
+   "opponent": "mc50",
+   "seed": 8,
+   "seat": 1,
+   "result": 0.0,
+   "score": 54,
+   "opponent_score": 91
+  },
+  {
+   "opponent": "mc50",
+   "seed": 9,
+   "seat": 0,
+   "result": 1.0,
+   "score": 89,
+   "opponent_score": 85
+  },
+  {
+   "opponent": "mc50",
+   "seed": 9,
+   "seat": 1,
+   "result": 1.0,
+   "score": 84,
+   "opponent_score": 65
+  },
+  {
+   "opponent": "mc50",
+   "seed": 10,
+   "seat": 0,
+   "result": 1.0,
+   "score": 60,
+   "opponent_score": 58
+  },
+  {
+   "opponent": "mc50",
+   "seed": 10,
+   "seat": 1,
+   "result": 1.0,
+   "score": 67,
+   "opponent_score": 53
+  },
+  {
+   "opponent": "mc50",
+   "seed": 11,
+   "seat": 0,
+   "result": 0.0,
+   "score": 71,
+   "opponent_score": 72
+  },
+  {
+   "opponent": "mc50",
+   "seed": 11,
+   "seat": 1,
+   "result": 1.0,
+   "score": 71,
+   "opponent_score": 67
+  },
+  {
+   "opponent": "mc50",
+   "seed": 12,
+   "seat": 0,
+   "result": 1.0,
+   "score": 69,
+   "opponent_score": 68
+  },
+  {
+   "opponent": "mc50",
+   "seed": 12,
+   "seat": 1,
+   "result": 0.0,
+   "score": 66,
+   "opponent_score": 77
+  },
+  {
+   "opponent": "mc50",
+   "seed": 13,
+   "seat": 0,
+   "result": 1.0,
+   "score": 82,
+   "opponent_score": 51
+  },
+  {
+   "opponent": "mc50",
+   "seed": 13,
+   "seat": 1,
+   "result": 0.0,
+   "score": 62,
+   "opponent_score": 84
+  },
+  {
+   "opponent": "mc50",
+   "seed": 14,
+   "seat": 0,
+   "result": 0.0,
+   "score": 52,
+   "opponent_score": 64
+  },
+  {
+   "opponent": "mc50",
+   "seed": 14,
+   "seat": 1,
+   "result": 1.0,
+   "score": 77,
+   "opponent_score": 63
+  },
+  {
+   "opponent": "mc50",
+   "seed": 15,
+   "seat": 0,
+   "result": 0.0,
+   "score": 50,
+   "opponent_score": 67
+  },
+  {
+   "opponent": "mc50",
+   "seed": 15,
+   "seat": 1,
+   "result": 1.0,
+   "score": 57,
+   "opponent_score": 52
+  },
+  {
+   "opponent": "mc50",
+   "seed": 16,
+   "seat": 0,
+   "result": 0.0,
+   "score": 45,
+   "opponent_score": 77
+  },
+  {
+   "opponent": "mc50",
+   "seed": 16,
+   "seat": 1,
+   "result": 1.0,
+   "score": 75,
+   "opponent_score": 59
+  },
+  {
+   "opponent": "mc50",
+   "seed": 17,
+   "seat": 0,
+   "result": 1.0,
+   "score": 79,
+   "opponent_score": 63
+  },
+  {
+   "opponent": "mc50",
+   "seed": 17,
+   "seat": 1,
+   "result": 1.0,
+   "score": 85,
+   "opponent_score": 65
+  },
+  {
+   "opponent": "mc50",
+   "seed": 18,
+   "seat": 0,
+   "result": 0.0,
+   "score": 74,
+   "opponent_score": 76
+  },
+  {
+   "opponent": "mc50",
+   "seed": 18,
+   "seat": 1,
+   "result": 0.0,
+   "score": 74,
+   "opponent_score": 84
+  },
+  {
+   "opponent": "mc50",
+   "seed": 19,
+   "seat": 0,
+   "result": 0.0,
+   "score": 56,
+   "opponent_score": 59
+  },
+  {
+   "opponent": "mc50",
+   "seed": 19,
+   "seat": 1,
+   "result": 0.0,
+   "score": 56,
+   "opponent_score": 60
+  },
+  {
+   "opponent": "mc50",
+   "seed": 20,
+   "seat": 0,
+   "result": 1.0,
+   "score": 63,
+   "opponent_score": 60
+  },
+  {
+   "opponent": "mc50",
+   "seed": 20,
+   "seat": 1,
+   "result": 0.0,
+   "score": 60,
+   "opponent_score": 80
+  },
+  {
+   "opponent": "mc50",
+   "seed": 21,
+   "seat": 0,
+   "result": 0.0,
+   "score": 61,
+   "opponent_score": 86
+  },
+  {
+   "opponent": "mc50",
+   "seed": 21,
+   "seat": 1,
+   "result": 0.0,
+   "score": 57,
+   "opponent_score": 58
+  },
+  {
+   "opponent": "mc50",
+   "seed": 22,
+   "seat": 0,
+   "result": 1.0,
+   "score": 77,
+   "opponent_score": 71
+  },
+  {
+   "opponent": "mc50",
+   "seed": 22,
+   "seat": 1,
+   "result": 1.0,
+   "score": 88,
+   "opponent_score": 65
+  },
+  {
+   "opponent": "mc50",
+   "seed": 23,
+   "seat": 0,
+   "result": 0.0,
+   "score": 55,
+   "opponent_score": 72
+  },
+  {
+   "opponent": "mc50",
+   "seed": 23,
+   "seat": 1,
+   "result": 1.0,
+   "score": 74,
+   "opponent_score": 63
+  },
+  {
+   "opponent": "mc50",
+   "seed": 24,
+   "seat": 0,
+   "result": 0.0,
+   "score": 78,
+   "opponent_score": 82
+  },
+  {
+   "opponent": "mc50",
+   "seed": 24,
+   "seat": 1,
+   "result": 1.0,
+   "score": 71,
+   "opponent_score": 54
+  },
+  {
+   "opponent": "mc50",
+   "seed": 25,
+   "seat": 0,
+   "result": 1.0,
+   "score": 77,
+   "opponent_score": 60
+  },
+  {
+   "opponent": "mc50",
+   "seed": 25,
+   "seat": 1,
+   "result": 0.0,
+   "score": 75,
+   "opponent_score": 77
+  },
+  {
+   "opponent": "mc50",
+   "seed": 26,
+   "seat": 0,
+   "result": 1.0,
+   "score": 67,
+   "opponent_score": 51
+  },
+  {
+   "opponent": "mc50",
+   "seed": 26,
+   "seat": 1,
+   "result": 1.0,
+   "score": 94,
+   "opponent_score": 60
+  },
+  {
+   "opponent": "mc50",
+   "seed": 27,
+   "seat": 0,
+   "result": 0.0,
+   "score": 54,
+   "opponent_score": 73
+  },
+  {
+   "opponent": "mc50",
+   "seed": 27,
+   "seat": 1,
+   "result": 1.0,
+   "score": 70,
+   "opponent_score": 40
+  },
+  {
+   "opponent": "mc50",
+   "seed": 28,
+   "seat": 0,
+   "result": 0.0,
+   "score": 88,
+   "opponent_score": 89
+  },
+  {
+   "opponent": "mc50",
+   "seed": 28,
+   "seat": 1,
+   "result": 0.0,
+   "score": 71,
+   "opponent_score": 90
+  },
+  {
+   "opponent": "mc50",
+   "seed": 29,
+   "seat": 0,
+   "result": 1.0,
+   "score": 70,
+   "opponent_score": 67
+  },
+  {
+   "opponent": "mc50",
+   "seed": 29,
+   "seat": 1,
+   "result": 0.0,
+   "score": 67,
+   "opponent_score": 70
+  },
+  {
+   "opponent": "mc50",
+   "seed": 30,
+   "seat": 0,
+   "result": 0.0,
+   "score": 55,
+   "opponent_score": 63
+  },
+  {
+   "opponent": "mc50",
+   "seed": 30,
+   "seat": 1,
+   "result": 0.0,
+   "score": 56,
+   "opponent_score": 57
+  },
+  {
+   "opponent": "mc50",
+   "seed": 31,
+   "seat": 0,
+   "result": 1.0,
+   "score": 73,
+   "opponent_score": 70
+  },
+  {
+   "opponent": "mc50",
+   "seed": 31,
+   "seat": 1,
+   "result": 1.0,
+   "score": 73,
+   "opponent_score": 61
+  },
+  {
+   "opponent": "mc50",
+   "seed": 32,
+   "seat": 0,
+   "result": 1.0,
+   "score": 66,
+   "opponent_score": 65
+  },
+  {
+   "opponent": "mc50",
+   "seed": 32,
+   "seat": 1,
+   "result": 1.0,
+   "score": 70,
+   "opponent_score": 47
+  },
+  {
+   "opponent": "mc50",
+   "seed": 33,
+   "seat": 0,
+   "result": 0.0,
+   "score": 64,
+   "opponent_score": 79
+  },
+  {
+   "opponent": "mc50",
+   "seed": 33,
+   "seat": 1,
+   "result": 0.0,
+   "score": 66,
+   "opponent_score": 70
+  },
+  {
+   "opponent": "mc50",
+   "seed": 34,
+   "seat": 0,
+   "result": 1.0,
+   "score": 79,
+   "opponent_score": 60
+  },
+  {
+   "opponent": "mc50",
+   "seed": 34,
+   "seat": 1,
+   "result": 0.0,
+   "score": 65,
+   "opponent_score": 69
+  },
+  {
+   "opponent": "mc50",
+   "seed": 35,
+   "seat": 0,
+   "result": 0.0,
+   "score": 77,
+   "opponent_score": 91
+  },
+  {
+   "opponent": "mc50",
+   "seed": 35,
+   "seat": 1,
+   "result": 1.0,
+   "score": 79,
+   "opponent_score": 62
+  },
+  {
+   "opponent": "mc50",
+   "seed": 36,
+   "seat": 0,
+   "result": 1.0,
+   "score": 61,
+   "opponent_score": 60
+  },
+  {
+   "opponent": "mc50",
+   "seed": 36,
+   "seat": 1,
+   "result": 1.0,
+   "score": 82,
+   "opponent_score": 74
+  },
+  {
+   "opponent": "mc50",
+   "seed": 37,
+   "seat": 0,
+   "result": 1.0,
+   "score": 67,
+   "opponent_score": 51
+  },
+  {
+   "opponent": "mc50",
+   "seed": 37,
+   "seat": 1,
+   "result": 0.0,
+   "score": 63,
+   "opponent_score": 63
+  },
+  {
+   "opponent": "mc50",
+   "seed": 38,
+   "seat": 0,
+   "result": 1.0,
+   "score": 77,
+   "opponent_score": 50
+  },
+  {
+   "opponent": "mc50",
+   "seed": 38,
+   "seat": 1,
+   "result": 1.0,
+   "score": 72,
+   "opponent_score": 59
+  },
+  {
+   "opponent": "mc50",
+   "seed": 39,
+   "seat": 0,
+   "result": 0.0,
+   "score": 57,
+   "opponent_score": 79
+  },
+  {
+   "opponent": "mc50",
+   "seed": 39,
+   "seat": 1,
+   "result": 1.0,
+   "score": 64,
+   "opponent_score": 56
+  }
+ ]
+}
